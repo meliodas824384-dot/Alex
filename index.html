@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌙 Luna 12.0 - Tu Asistente Universal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+        <canvas id="canvas"></canvas>
+        
+        <!-- SIDEBAR -->
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>🌙 Luna 12.0</h2>
+                <button class="toggle-btn" id="closeSidebar"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <!-- INFORMACIÓN -->
+                <div class="nav-category">📡 INFORMACIÓN</div>
+                <div class="nav-item" data-section="chat"><i class="fas fa-comments"></i> Chat IA</div>
+                <div class="nav-item" data-section="weather"><i class="fas fa-cloud"></i> Clima</div>
+                <div class="nav-item" data-section="news"><i class="fas fa-newspaper"></i> Noticias</div>
+                <div class="nav-item" data-section="wikipedia"><i class="fas fa-book"></i> Wikipedia</div>
+                <div class="nav-item" data-section="crypto"><i class="fas fa-coins"></i> Criptomonedas</div>
+                <div class="nav-item" data-section="stocks"><i class="fas fa-chart-line"></i> Acciones</div>
+                <div class="nav-item" data-section="currency"><i class="fas fa-dollar-sign"></i> Divisas</div>
+                <div class="nav-item" data-section="sports"><i class="fas fa-football"></i> Deportes</div>
+                <div class="nav-item" data-section="worldclock"><i class="fas fa-globe"></i> Reloj Mundial</div>
+                <div class="nav-item" data-section="aqi"><i class="fas fa-wind"></i> Calidad Aire</div>
+                
+                <!-- ENTRETENIMIENTO -->
+                <div class="nav-category">🎮 ENTRETENIMIENTO</div>
+                <div class="nav-item" data-section="movies"><i class="fas fa-film"></i> Películas</div>
+                <div class="nav-item" data-section="music"><i class="fas fa-music"></i> Música</div>
+                <div class="nav-item" data-section="games"><i class="fas fa-gamepad"></i> Juegos</div>
+                <div class="nav-item" data-section="memes"><i class="fas fa-laugh"></i> Memes</div>
+                <div class="nav-item" data-section="jokes"><i class="fas fa-grin-squint"></i> Chistes</div>
+                <div class="nav-item" data-section="quotes"><i class="fas fa-quote-left"></i> Frases</div>
+                <div class="nav-item" data-section="anime"><i class="fas fa-image"></i> Anime</div>
+                <div class="nav-item" data-section="reddit"><i class="fab fa-reddit"></i> Reddit</div>
+                
+                <!-- PRODUCTIVIDAD -->
+                <div class="nav-category">📋 PRODUCTIVIDAD</div>
+                <div class="nav-item" data-section="tasks"><i class="fas fa-tasks"></i> Tareas</div>
+                <div class="nav-item" data-section="notes"><i class="fas fa-sticky-note"></i> Notas</div>
+                <div class="nav-item" data-section="calendar"><i class="fas fa-calendar"></i> Calendario</div>
+                <div class="nav-item" data-section="pomodoro"><i class="fas fa-hourglass"></i> Pomodoro</div>
+                <div class="nav-item" data-section="reminders"><i class="fas fa-bell"></i> Recordatorios</div>
+                <div class="nav-item" data-section="goals"><i class="fas fa-bullseye"></i> Metas</div>
+                <div class="nav-item" data-section="budget"><i class="fas fa-wallet"></i> Presupuesto</div>
+                <div class="nav-item" data-section="habits"><i class="fas fa-check-circle"></i> Hábitos</div>
+                
+                <!-- HERRAMIENTAS -->
+                <div class="nav-category">🛠️ HERRAMIENTAS</div>
+                <div class="nav-item" data-section="calculator"><i class="fas fa-calculator"></i> Calculadora</div>
+                <div class="nav-item" data-section="converter"><i class="fas fa-exchange-alt"></i> Conversor</div>
+                <div class="nav-item" data-section="translator"><i class="fas fa-language"></i> Traductor</div>
+                <div class="nav-item" data-section="qrcode"><i class="fas fa-qrcode"></i> QR Code</div>
+                <div class="nav-item" data-section="colors"><i class="fas fa-palette"></i> Colores</div>
+                <div class="nav-item" data-section="password"><i class="fas fa-key"></i> Contraseñas</div>
+                <div class="nav-item" data-section="timer"><i class="fas fa-stopwatch"></i> Temporizador</div>
+                <div class="nav-item" data-section="maps"><i class="fas fa-map"></i> Mapas</div>
+                <div class="nav-item" data-section="md5"><i class="fas fa-lock"></i> Encriptación</div>
+                <div class="nav-item" data-section="base64"><i class="fas fa-code"></i> Base64</div>
+                
+                <!-- DESARROLLO -->
+                <div class="nav-category">👨‍💻 DESARROLLO</div>
+                <div class="nav-item" data-section="github"><i class="fab fa-github"></i> GitHub</div>
+                <div class="nav-item" data-section="apis"><i class="fas fa-plug"></i> APIs</div>
+                <div class="nav-item" data-section="json"><i class="fas fa-brackets-curly"></i> JSON</div>
+                <div class="nav-item" data-section="regex"><i class="fas fa-filter"></i> Regex</div>
+                <div class="nav-item" data-section="code"><i class="fas fa-code"></i> Code</div>
+                
+                <!-- SALUD -->
+                <div class="nav-category">💪 SALUD</div>
+                <div class="nav-item" data-section="bmi"><i class="fas fa-weight"></i> BMI</div>
+                <div class="nav-item" data-section="calories"><i class="fas fa-fire"></i> Calorías</div>
+                <div class="nav-item" data-section="meditation"><i class="fas fa-spa"></i> Meditación</div>
+                <div class="nav-item" data-section="workouts"><i class="fas fa-dumbbell"></i> Ejercicios</div>
+                <div class="nav-item" data-section="water"><i class="fas fa-water"></i> Agua</div>
+                
+                <!-- PC CONTROL -->
+                <div class="nav-category">🖥️ CONTROL PC</div>
+                <div class="nav-item" data-section="pc-system"><i class="fas fa-desktop"></i> Sistema</div>
+                <div class="nav-item" data-section="pc-power"><i class="fas fa-power-off"></i> Energía</div>
+                <div class="nav-item" data-section="pc-files"><i class="fas fa-folder"></i> Archivos</div>
+                <div class="nav-item" data-section="pc-apps"><i class="fas fa-cube"></i> Aplicaciones</div>
+                <div class="nav-item" data-section="pc-network"><i class="fas fa-network-wired"></i> Red</div>
+                <div class="nav-item" data-section="pc-screen"><i class="fas fa-monitor"></i> Pantalla</div>
+                <div class="nav-item" data-section="pc-sound"><i class="fas fa-volume-up"></i> Sonido</div>
+                <div class="nav-item" data-section="pc-security"><i class="fas fa-shield-alt"></i> Seguridad</div>
+                
+                <!-- MÓVIL CONTROL -->
+                <div class="nav-category">📱 CONTROL MÓVIL</div>
+                <div class="nav-item" data-section="mobile-device"><i class="fas fa-mobile-alt"></i> Dispositivo</div>
+                <div class="nav-item" data-section="mobile-files"><i class="fas fa-folder-open"></i> Archivos</div>
+                <div class="nav-item" data-section="mobile-settings"><i class="fas fa-sliders-h"></i> Configuración</div>
+                <div class="nav-item" data-section="mobile-apps"><i class="fas fa-th"></i> Aplicaciones</div>
+                <div class="nav-item" data-section="mobile-sms"><i class="fas fa-sms"></i> Mensajes</div>
+                <div class="nav-item" data-section="mobile-calls"><i class="fas fa-phone"></i> Llamadas</div>
+                <div class="nav-item" data-section="mobile-camera"><i class="fas fa-camera"></i> Cámara</div>
+                <div class="nav-item" data-section="mobile-contacts"><i class="fas fa-address-book"></i> Contactos</div>
+                
+                <!-- IOT CONTROL -->
+                <div class="nav-category">🏠 IOT / SMART HOME</div>
+                <div class="nav-item" data-section="iot-lights"><i class="fas fa-lightbulb"></i> Luces</div>
+                <div class="nav-item" data-section="iot-temperature"><i class="fas fa-thermometer-half"></i> Temperatura</div>
+                <div class="nav-item" data-section="iot-security"><i class="fas fa-video"></i> Cámaras</div>
+                <div class="nav-item" data-section="iot-locks"><i class="fas fa-lock"></i> Cerraduras</div>
+                <div class="nav-item" data-section="iot-appliances"><i class="fas fa-microchip"></i> Electrodomésticos</div>
+                <div class="nav-item" data-section="iot-energy"><i class="fas fa-bolt"></i> Energía</div>
+                <div class="nav-item" data-section="iot-speakers"><i class="fas fa-speaker"></i> Altavoces</div>
+                
+                <!-- CONFIGURACIÓN -->
+                <div class="nav-category">⚙️ CONFIGURACIÓN</div>
+                <div class="nav-item" data-section="settings"><i class="fas fa-cog"></i> Preferencias</div>
+                <div class="nav-item" data-section="about"><i class="fas fa-info-circle"></i> Acerca de</div>
+            </nav>
+        </div>
+        
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+            <!-- HEADER -->
+            <div class="header">
+                <button class="menu-btn" id="openSidebar"><i class="fas fa-bars"></i></button>
+                <div id="pageTitle">🌙 Luna 12.0</div>
+                <div class="header-icons">
+                    <button class="icon-btn" id="notificationsBtn" title="Notificaciones">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge" id="notificationBadge">0</span>
+                    </button>
+                    <button class="icon-btn" id="helpBtn" title="Ayuda"><i class="fas fa-question-circle"></i></button>
+                    <button class="icon-btn" id="themeBtn" title="Tema"><i class="fas fa-moon"></i></button>
+                </div>
+            </div>
+            
+            <!-- CONTENT -->
+            <div class="content-area" id="contentArea">
+                <!-- Sections will be loaded here -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- MODALS -->
+    <div class="modal" id="settingsModal">
+        <div class="modal-content">
+            <span class="close" id="closeSettings">&times;</span>
+            <h2>⚙️ Configuración</h2>
+            <div id="settingsContent"></div>
+        </div>
+    </div>
+    
+    <div class="modal" id="notificationsModal">
+        <div class="modal-content">
+            <span class="close" id="closeNotifications">&times;</span>
+            <h2>🔔 Notificaciones</h2>
+            <div id="notificationsContent"></div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode.js/1.5.3/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
